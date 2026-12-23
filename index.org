@@ -1,0 +1,28 @@
+#+title: notebook
+#+date: [2026-12-14 Mon 07:03]
+#+startup: entitiespretty
+#+link: wikipedia https://en.wikipedia.org/wiki/%s
+
+#+begin_block introduction
+I started making a list of my interests on [2026-12-15 Tue].
+I really love philosophy!
+#+end_block
+
+
+
+* <<<Zettlekasten>>> :notes:
+
+** ai answer to what goes on note cards
+
+A Zettelkasten note typically contains a title, unique ID, atomic content in your own words, references, and links to related notes. ⁠
+
+Title — A short phrase capturing the single idea (some prefer phrasing it as a claim or question).
+Unique ID — A timestamp like 202509071430 or sequential number (001, 014a) so links survive renames. ⁠
+Content — One idea in 3–6 sentences, written in your own words; mark any quotation explicitly. ⁠
+References — Source citation (author, year, page) or link to the literature note that holds it. ⁠
+Links — At least one connection to an existing note, with a brief reason explaining why they relate. ⁠
+Tags / Keywords (optional) — For grouping by theme when links alone aren't enough. ⁠
+
+
+** links
+- https://en.wikipedia.org/wiki/Zettelkasten

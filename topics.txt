@@ -1,0 +1,304 @@
+#+title: notebook
+#+date: [2026-12-14 Mon 07:03]
+#+startup: entitiespretty
+#+link: wikipedia https://en.wikipedia.org/wiki/%s
+
+#+begin_block introduction
+I started making a list of my interests on [2026-12-15 Tue].
+I really love philosophy!
+#+end_block
+
+
+
+
+* <<<3D printing>>>
+* <<<42>>>
+* <<<AACT>>>
+* <<<abstract algebra>>>
+* <<<acid>>>
+* <<<ACS>>>
+* <<<algebra>>>
+* <<<\Alpha>>>                                                             :Greek:
+* <<<Amazon>>>
+* <<<AMR>>>
+* <<<anthropology>>>
+* <<<Apple Computer>>>
+* <<<Area 51>>>
+* <<<argumentation>>>
+* <<<Aristotle>>>
+* <<<Arizona>>>
+* <<<art>>>
+* <<<artificial intellegence>>>
+* <<<astronomy>>>
+* <<<atom>>>
+* <<<audiobooks>>>
+* <<<Avalon>>>
+* <<<baking>>>
+* <<<base>>>
+* <<<beer>>>
+* <<<boats>>>
+* <<<books>>>
+* <<<Bookstores>>>
+* <<<Breaking Bad>>>
+* <<<Buddhism>>>
+* <<<C++>>>
+* <<<C>>>
+* <<<calculus>>>
+* <<<California>>>
+* <<<California City>>>
+* <<<Canada>>>
+* <<<capitalism>>>
+* <<<cars>>>
+* <<<Catalina Island>>>
+* <<<categories>>>
+* <<<cats>>>
+* <<<Chase>>>
+* <<<chemistry>>>
+* <<<chess>>>
+* <<<children>>>
+* <<<Christianity>>>
+* <<<Citibank>>>
+* <<<Coast Guard>>>
+* <<<cocktails>>>
+* <<<comedy>>>
+* <<<communication>>>
+* <<<communism>>>
+* <<<computer>>>
+* <<<construction>>>
+* <<<cooking>>>
+* <<<creativity>>>
+* <<<crime>>>
+* <<<critical thinking>>>
+* <<<crosscutting concepts>>> <<<(CCC)>>>
+* <<<CSET>>>
+* <<<culture>>>
+* <<<current>>>
+* <<<directory>>>
+* <<<dogs>>>
+* <<<doom scrolling>>>
+* <<<drawing>>>
+* <<<driving>>>
+* <<<drugs>>>
+* <<<economics>>>
+* <<<education>>>
+* <<<electron>>>
+* <<<electronics>>>
+* <<<emacs>>>
+* <<<E = mc^2>>>
+* <<<EMT>>>
+* <<<English>>>
+* <<<ethics>>>
+* <<<Europe>>>
+* <<<exercise>>>
+* <<<family>>>
+* <<<fiction>>>
+* <<<fitness>>>
+* <<<flying>>>
+* <<<food>>>
+* <<<free software>>>
+* <<<French>>>
+* <<<games>>>
+* <<<gardening>>>
+* <<<geography>>>
+* <<<geology>>>
+* <<<geometry>>>
+* <<<German>>>
+* <<</Getting things Done/>>>  :book:
+* <<<Glendora>>>
+* <<<Go>>>  
+* <<<government>>>
+* <<<grammar>>>
+* <<<Greek>>>
+* <<<greenhouse>>>
+* <<<guitar>>>
+* <<<ham radio>>>
+* <<<Hawaii>>>
+* <<<health>>>
+* <<<hiking>>>
+* <<<history>>>
+* <<<home>>>
+* <<<house>>>
+* <<<humor>>>
+* <<<information>>>
+* <<<Intellectualism>>>
+
+** links
+- https://en.wikipedia.org/wiki/Intellectualism
+  
+* <<<interests>>>
+* <<<internet>>>
+* <<<investing>>>
+* <<<Islam>>>
+* <<<Italian>>>
+* <<<Italy>>>
+* <<<Java>>>
+* <<<journaling>>>
+* <<<journalism>>>
+* <<<Karen Walton>>>
+* <<<Kindle>>>
+* <<<knowledge>>>
+* <<<koi>>>
+* <<<LACERA>>>
+* <<<Lahina>>>
+* <<<Lake Havasu>>>
+* <<<language>>>
+* <<<LASD>>>
+* <<<Latin>>>
+* <<<LAUSD>>>
+* <<<law>>>
+* <<<law enforcement>>>
+* <<<law school>>>
+* <<<learning>>>
+* <<<life>>>
+* <<<life-long learning>>>
+* <<<linear algebra>>>
+* <<<linguistics>>>
+* <<<linux>>>
+* <<<lisp>>>
+* <<<list>>>
+* <<<logic>>>
+* <<<longevity>>>
+* <<<Los Angeles>>>
+* <<<making lists>>>
+* <<<marijuana>>>
+* <<<marriage>>>
+* <<<mathematics>>>
+* <<<medical school>>>
+* <<<medicine>>>
+* <<<metaphysics>>>
+* <<<Mexico>>>
+* <<<military>>>
+* <<<mindfulness>>>
+* <<<money>>>
+* <<<mortgage>>>
+* <<<movies>>>
+* <<<music>>>
+* <<<Needles>>>
+* <<<networks>>>
+* <<<neutron>>>
+* <<<NGSS>>>
+
+** links
+
+- https://en.wikipedia.org/wiki/Next_Generation_Science_Standards
+- https://www.nextgenscience.org/
+
+* <<<non-fiction>>>
+* <<<notes>>>
+* <<<note taking>>>
+* <<<\Omega>>>
+* <<<organization>>>
+* <<<orgmode>>>
+- [[wikipedia:Org-mode][wikipedia]]
+* <<<Our Town>>>
+* <<<PACS>>>
+* <<<painting>>>
+* <<<pandoc>>>
+* <<<parenting>>>
+* <<<Parker>>>
+* <<<people>>>
+* <<<pets>>>
+* <<<philosophy>>>
+* <<<physics>>>
+* <<<\pi>>>
+* <<<piano>>>
+* <<<pilot licence>>>
+* <<<planes>>>
+* <<<Plato>>>
+* <<<plumbing>>>
+* <<<politics>>>
+* <<<pornography>>>
+* <<<power>>>
+* <<<preparation>>>
+* <<<procrastination>>>
+* <<<programming languages>>>
+* <<<proton>>>
+* <<<psychology>>>
+* <<<Python>>>
+* <<<radio>>>
+* <<<reading>>>
+* <<<real estate>>>
+* <<<religion>>>
+* <<<resistance>>>
+* <<<retirement>>>
+* <<<Rick and Morty>>>
+* <<<Rome>>>
+* <<<Ruby>>>
+* <<<running>>>
+* <<<Rust>>>
+* <<<sailing>>>
+* <<<San Bernardino>>>
+* <<<San Dimas>>>
+* <<<Santa Clarita>>>
+* <<<Satanism>>>
+* <<<Schoology>>>
+* <<<science>>>
+* <<<science fiction>>>
+* <<<screenwriting>>>
+* <<<scuba diving>>>
+* <<<Sherman Oaks>>>
+* <<<shit>>>
+* <<<Simi Valley>>>
+* <<<singing>>>
+* <<<sleeping>>>
+* <<<snakes>>>
+* <<<socialism>>>
+* <<<social media>>>
+* <<<software>>>
+* <<<soldering>>>
+* <<<song writing>>>
+* <<<Spanish>>>
+* <<<spelling>>>
+* <<<spirituality>>>
+* <<<Steve Jobs>>>
+* <<<STRS>>>
+* <<<surfing>>>
+* <<<systems>>>
+* <<<tags>>>
+* <<<teaching>>>
+* <<<technology>>>
+* <<<television>>>
+* <<<terms>>>
+* <<<theater>>>
+* <<<The Great Courses>>>
+* <<<The Teaching Company>>>
+* <<<thinking>>>
+* <<<thought experiment>>>
+* <<<thoughts>>>
+* <<<time management>>>
+* <<<tools>>>
+* <<<travel>>>
+* <<<trigonometry>>>
+* <<<truth>>>
+* <<<universe>>>
+* <<<Venice>>>
+* <<<Ventura>>>
+* <<<vim>>>
+* <<<vocabulary>>>
+* <<<web development>>>
+* <<<welding>>>
+* <<<West Hollywood>>>
+* <<<Westmed>>>
+* <<<wine>>>
+* <<<wisdom>>>
+* <<</Women, fire, and dangerous things/>>>
+* <<<wood working>>>
+* <<<work>>>
+* <<<writers>>>
+* <<<writing>>>
+* <<<Zettlekasten>>> :notes:
+
+** ai answer to what goes on note cards
+
+A Zettelkasten note typically contains a title, unique ID, atomic content in your own words, references, and links to related notes. ⁠
+
+Title — A short phrase capturing the single idea (some prefer phrasing it as a claim or question).
+Unique ID — A timestamp like 202509071430 or sequential number (001, 014a) so links survive renames. ⁠
+Content — One idea in 3–6 sentences, written in your own words; mark any quotation explicitly. ⁠
+References — Source citation (author, year, page) or link to the literature note that holds it. ⁠
+Links — At least one connection to an existing note, with a brief reason explaining why they relate. ⁠
+Tags / Keywords (optional) — For grouping by theme when links alone aren't enough. ⁠
+
+
+** links
+- https://en.wikipedia.org/wiki/Zettelkasten

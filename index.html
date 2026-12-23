@@ -1,0 +1,1223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2026-12-18 Fri 07:13 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>notebook</title>
+<meta name="author" content="tyler" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+</head>
+<body>
+<div id="content" class="content">
+<h1 class="title">notebook</h1>
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#orgf8fb473">1. 3D printing</a></li>
+<li><a href="#org88a3e08">2. 42</a></li>
+<li><a href="#orgc33c61e">3. abstract algebra</a></li>
+<li><a href="#orgeb2dc9f">4. acting</a></li>
+<li><a href="#orgc05c2ab">5. algebra</a></li>
+<li><a href="#orge33ce44">6. &Alpha;&#xa0;&#xa0;&#xa0;<span class="tag"><span class="Greek">Greek</span></span></a></li>
+<li><a href="#orgcf874d6">7. Amazon</a></li>
+<li><a href="#org123a664">8. AMR</a></li>
+<li><a href="#orgaa40622">9. anthropology</a></li>
+<li><a href="#orgb89e59d">10. Apple Computer</a></li>
+<li><a href="#orgd939e79">11. Area 51</a></li>
+<li><a href="#orgc727872">12. argumentation</a></li>
+<li><a href="#org6c4fd12">13. Aristotle</a></li>
+<li><a href="#org697cc3a">14. Arizona</a></li>
+<li><a href="#org3d05e31">15. art</a></li>
+<li><a href="#orgf2b2fd0">16. artificial intellegence</a></li>
+<li><a href="#orge1794e6">17. astronomy</a></li>
+<li><a href="#org096daa4">18. atom</a></li>
+<li><a href="#orgb858b4b">19. audiobooks</a></li>
+<li><a href="#org20a8d27">20. Avalon</a></li>
+<li><a href="#org8c84557">21. baking</a></li>
+<li><a href="#org6c7677f">22. beer</a></li>
+<li><a href="#orgc0f7aa3">23. boats</a></li>
+<li><a href="#orgda7f912">24. books</a></li>
+<li><a href="#orgdadfc06">25. Bookstores</a></li>
+<li><a href="#orgc937932">26. Breaking Bad</a></li>
+<li><a href="#org6bd1cd9">27. Buddhism</a></li>
+<li><a href="#org8947cf6">28. C++</a></li>
+<li><a href="#org966cb05">29. C</a></li>
+<li><a href="#orgd3b0514">30. calculus</a></li>
+<li><a href="#org0f993bf">31. California</a></li>
+<li><a href="#org2175f41">32. California City</a></li>
+<li><a href="#org5d2a525">33. Canada</a></li>
+<li><a href="#org43f9649">34. capitalism</a></li>
+<li><a href="#orgca9edb2">35. cars</a></li>
+<li><a href="#org7299d9a">36. Catalina Island</a></li>
+<li><a href="#orgd9d2643">37. categories</a></li>
+<li><a href="#org81bbe3b">38. cats</a></li>
+<li><a href="#orga38eeea">39. chemistry</a></li>
+<li><a href="#orgaf8f8cb">40. chess</a></li>
+<li><a href="#orge1b8f6d">41. Christianity</a></li>
+<li><a href="#org1bbe141">42. Coast Guard</a></li>
+<li><a href="#orgc5bcde5">43. cocktails</a></li>
+<li><a href="#org80661bb">44. comedy</a></li>
+<li><a href="#orgb1d822a">45. communication</a></li>
+<li><a href="#orgb514557">46. communism</a></li>
+<li><a href="#orgedf8e9c">47. computer</a></li>
+<li><a href="#org89d25c1">48. construction</a></li>
+<li><a href="#orgff26358">49. cooking</a></li>
+<li><a href="#org92114f1">50. creativity</a></li>
+<li><a href="#orgdf70337">51. crime</a></li>
+<li><a href="#org990f55a">52. critical thinking</a></li>
+<li><a href="#org708c6c0">53. CSET</a></li>
+<li><a href="#org4553269">54. culture</a></li>
+<li><a href="#orgc6e75a7">55. current</a></li>
+<li><a href="#org444bf97">56. directory</a></li>
+<li><a href="#org02cecd3">57. dogs</a></li>
+<li><a href="#orga952ebd">58. doom scrolling</a></li>
+<li><a href="#orga4dadbc">59. drawing</a></li>
+<li><a href="#org6e2e0be">60. driving</a></li>
+<li><a href="#org1932387">61. drugs</a></li>
+<li><a href="#orgf97f754">62. economics</a></li>
+<li><a href="#orgc937e10">63. education</a></li>
+<li><a href="#org872bcdb">64. electron</a></li>
+<li><a href="#org6fb1b3b">65. electronics</a></li>
+<li><a href="#org99070c5">66. emacs</a></li>
+<li><a href="#orgbea7490">67. EMT</a></li>
+<li><a href="#org97a4b02">68. English</a></li>
+<li><a href="#org887e4b0">69. ethics</a></li>
+<li><a href="#org8e2b4e3">70. Europe</a></li>
+<li><a href="#org01eb57e">71. exercise</a></li>
+<li><a href="#orgfcf6e53">72. family</a></li>
+<li><a href="#org5ed4d74">73. fiction</a></li>
+<li><a href="#org7f8068d">74. fitness</a></li>
+<li><a href="#org036a912">75. flying</a></li>
+<li><a href="#org53fe67e">76. food</a></li>
+<li><a href="#org7da4ceb">77. free software</a></li>
+<li><a href="#org67ebde1">78. French</a></li>
+<li><a href="#org1c6e561">79. games</a></li>
+<li><a href="#org6d38b3f">80. gardening</a></li>
+<li><a href="#orga013d4b">81. geography</a></li>
+<li><a href="#org9a0bc42">82. geology</a></li>
+<li><a href="#org3216867">83. geometry</a></li>
+<li><a href="#org718058c">84. German</a></li>
+<li><a href="#org1b63b0d">85. <i>Getting things Done</i></a></li>
+<li><a href="#org6f8b414">86. Glendora</a></li>
+<li><a href="#org73a662e">87. Go</a></li>
+<li><a href="#org87873dc">88. government</a></li>
+<li><a href="#org148b0f3">89. grammar</a></li>
+<li><a href="#org91ded88">90. Greek</a></li>
+<li><a href="#org1334a00">91. greenhouse</a></li>
+<li><a href="#org1ad08d8">92. guitar</a></li>
+<li><a href="#orga5b232e">93. ham radio</a></li>
+<li><a href="#org1881f9a">94. Hawaii</a></li>
+<li><a href="#orga4c6030">95. health</a></li>
+<li><a href="#orgeb68d79">96. hiking</a></li>
+<li><a href="#org943e883">97. history</a></li>
+<li><a href="#org3714cb3">98. home</a></li>
+<li><a href="#org245613d">99. house</a></li>
+<li><a href="#orga0308fc">100. humor</a></li>
+<li><a href="#org470a834">101. information</a></li>
+<li><a href="#org320438e">102. Intellectualism</a></li>
+<li><a href="#org21a7da5">103. interests</a></li>
+<li><a href="#org4b035c7">104. internet</a></li>
+<li><a href="#org01c0772">105. investing</a></li>
+<li><a href="#orge265720">106. Islam</a></li>
+<li><a href="#orgc458687">107. Italian</a></li>
+<li><a href="#orge28e688">108. Italy</a></li>
+<li><a href="#org2c9fffe">109. Java</a></li>
+<li><a href="#org10a9973">110. journaling</a></li>
+<li><a href="#orgf59088d">111. journalism</a></li>
+<li><a href="#org5ea9202">112. Karen</a></li>
+<li><a href="#org89c3b9c">113. Kindle</a></li>
+<li><a href="#org155a6a6">114. knowledge</a></li>
+<li><a href="#orgc05dd66">115. koi</a></li>
+<li><a href="#org8859005">116. Lahina</a></li>
+<li><a href="#orgf1393a9">117. Lake Havasu</a></li>
+<li><a href="#orgc46a7fe">118. language</a></li>
+<li><a href="#orgc1127c9">119. Latin</a></li>
+<li><a href="#org424b371">120. law</a></li>
+<li><a href="#org9ea1120">121. law enforcement</a></li>
+<li><a href="#org4a04f4f">122. law school</a></li>
+<li><a href="#orgb5c66ba">123. learning</a></li>
+<li><a href="#org1ae06c2">124. life</a></li>
+<li><a href="#org6fc9b61">125. life-long learning</a></li>
+<li><a href="#org24bc8b0">126. linear algebra</a></li>
+<li><a href="#orgab89926">127. linguistics</a></li>
+<li><a href="#org345eddd">128. linux</a></li>
+<li><a href="#orgbe3e466">129. lisp</a></li>
+<li><a href="#org5dc219c">130. list</a></li>
+<li><a href="#orgc2af79e">131. logic</a></li>
+<li><a href="#org140e4b7">132. longevity</a></li>
+<li><a href="#org4935f3c">133. Los Angeles</a></li>
+<li><a href="#orga3e31eb">134. making lists</a></li>
+<li><a href="#org5134460">135. marijuana</a></li>
+<li><a href="#orgd39ba2d">136. marriage</a></li>
+<li><a href="#orgc978597">137. mathematics</a></li>
+<li><a href="#orgc4fe646">138. medical school</a></li>
+<li><a href="#org641686b">139. medicine</a></li>
+<li><a href="#org90a2256">140. metaphysics</a></li>
+<li><a href="#org62d83e3">141. Mexico</a></li>
+<li><a href="#org50f7412">142. military</a></li>
+<li><a href="#orgde1705d">143. mindfulness</a></li>
+<li><a href="#org1abe5a5">144. money</a></li>
+<li><a href="#orgef045e5">145. movies</a></li>
+<li><a href="#org0a4d1b6">146. music</a></li>
+<li><a href="#orge2aca9e">147. Needles</a></li>
+<li><a href="#orga706688">148. networks</a></li>
+<li><a href="#org5d463d1">149. neutron</a></li>
+<li><a href="#orgfdb51f1">150. NGSS</a></li>
+<li><a href="#org37519c3">151. non-fiction</a></li>
+<li><a href="#orgcb69c71">152. notes</a></li>
+<li><a href="#orgc70f3bc">153. note taking</a></li>
+<li><a href="#org8e8d56c">154. &Omega;</a></li>
+<li><a href="#orgb78d257">155. organization</a></li>
+<li><a href="#org1475ba8">156. orgmode</a></li>
+<li><a href="#org1632c97">157. Our Town</a></li>
+<li><a href="#orge8e5c07">158. PACS</a></li>
+<li><a href="#org3bef9ee">159. painting</a></li>
+<li><a href="#org3e2e082">160. pandoc</a></li>
+<li><a href="#orgbe2d09a">161. parenting</a></li>
+<li><a href="#org66bba90">162. Parker</a></li>
+<li><a href="#org48f0eca">163. people</a></li>
+<li><a href="#org6f3c134">164. pets</a></li>
+<li><a href="#orgf6859df">165. philosophy</a></li>
+<li><a href="#org5efa66b">166. physics</a></li>
+<li><a href="#orgdf7f00c">167. &pi;</a></li>
+<li><a href="#orgb43a46e">168. piano</a></li>
+<li><a href="#orgc579194">169. planes</a></li>
+<li><a href="#orgf765a92">170. Plato</a></li>
+<li><a href="#orgf89ce85">171. plumbing</a></li>
+<li><a href="#org7810da7">172. politics</a></li>
+<li><a href="#orgc35aef6">173. pornography</a></li>
+<li><a href="#orgcb2d144">174. power</a></li>
+<li><a href="#orge984474">175. preparation</a></li>
+<li><a href="#orgadf9b80">176. programming languages</a></li>
+<li><a href="#orgbdae96a">177. proton</a></li>
+<li><a href="#orgf6af474">178. psychology</a></li>
+<li><a href="#org1c0d099">179. Python</a></li>
+<li><a href="#org58f0d87">180. radio</a></li>
+<li><a href="#orgc2b4f59">181. reading</a></li>
+<li><a href="#org07a688b">182. real estate</a></li>
+<li><a href="#org409ff4b">183. religion</a></li>
+<li><a href="#org608bbac">184. resistance</a></li>
+<li><a href="#org02b2052">185. retirement</a></li>
+<li><a href="#orgdad8b3f">186. Rick and Morty</a></li>
+<li><a href="#org6d34cf7">187. Rome</a></li>
+<li><a href="#org912cbf7">188. Ruby</a></li>
+<li><a href="#orgcc2bdad">189. running</a></li>
+<li><a href="#orgdf14cfc">190. Rust</a></li>
+<li><a href="#orgc7df3c6">191. sailing</a></li>
+<li><a href="#orgd76fde5">192. San Bernardino</a></li>
+<li><a href="#orga63a766">193. San Dimas</a></li>
+<li><a href="#org5f4898c">194. Santa Clarita</a></li>
+<li><a href="#org32f94cc">195. Satanism</a></li>
+<li><a href="#org519ab6b">196. science</a></li>
+<li><a href="#org02a056e">197. science fiction</a></li>
+<li><a href="#org3d38d66">198. screenwriting</a></li>
+<li><a href="#org368ea86">199. scuba diving</a></li>
+<li><a href="#org1cfacbb">200. Sherman Oaks</a></li>
+<li><a href="#org6ba954a">201. shit</a></li>
+<li><a href="#org4cc1a0d">202. Simi Valley</a></li>
+<li><a href="#org9cb9b90">203. singing</a></li>
+<li><a href="#org0cb2a94">204. sleeping</a></li>
+<li><a href="#org7aec22d">205. snakes</a></li>
+<li><a href="#org6aa86d5">206. socialism</a></li>
+<li><a href="#org1c25ff7">207. social media</a></li>
+<li><a href="#orgc72b108">208. software</a></li>
+<li><a href="#orgfa5916e">209. soldering</a></li>
+<li><a href="#org8cab931">210. song writing</a></li>
+<li><a href="#org3fe8699">211. Spanish</a></li>
+<li><a href="#orgac3220a">212. spelling</a></li>
+<li><a href="#orgaec25bf">213. spirituality</a></li>
+<li><a href="#org512a916">214. Steve Jobs</a></li>
+<li><a href="#org7d3cc1e">215. surfing</a></li>
+<li><a href="#orgfd127f0">216. systems</a></li>
+<li><a href="#org226457d">217. tags</a></li>
+<li><a href="#org60061a2">218. teaching</a></li>
+<li><a href="#org3360568">219. technology</a></li>
+<li><a href="#org45a6553">220. television</a></li>
+<li><a href="#org979bea5">221. terms</a></li>
+<li><a href="#orgd5b46be">222. theater</a></li>
+<li><a href="#org40cbde5">223. The Great Courses</a></li>
+<li><a href="#org3c01877">224. The Teaching Company</a></li>
+<li><a href="#org17c8de9">225. thinking</a></li>
+<li><a href="#org688319b">226. thought experiment</a></li>
+<li><a href="#orgd57fb31">227. thoughts</a></li>
+<li><a href="#org91efc9a">228. time management</a></li>
+<li><a href="#org4b3c445">229. tools</a></li>
+<li><a href="#org21a0e7d">230. travel</a></li>
+<li><a href="#org049e959">231. trigonometry</a></li>
+<li><a href="#org27e16bb">232. truth</a></li>
+<li><a href="#org7778746">233. universe</a></li>
+<li><a href="#org66df09b">234. Venice</a></li>
+<li><a href="#org705e11c">235. Ventura</a></li>
+<li><a href="#org2cef190">236. vim</a></li>
+<li><a href="#orgef2abf1">237. vocabulary</a></li>
+<li><a href="#org6de6989">238. web development</a></li>
+<li><a href="#org1e323d4">239. welding</a></li>
+<li><a href="#org053ccd6">240. West Hollywood</a></li>
+<li><a href="#org229ed2e">241. Westmed</a></li>
+<li><a href="#org6ce7369">242. wine</a></li>
+<li><a href="#org04a61cf">243. wisdom</a></li>
+<li><a href="#orgffb5475">244. <i>Women, fire, and dangerous things</i></a></li>
+<li><a href="#orgd01d691">245. wood working</a></li>
+<li><a href="#org1c4f0cd">246. work</a></li>
+<li><a href="#orgae89e75">247. writers</a></li>
+<li><a href="#org04aa467">248. writing</a></li>
+<li><a href="#org7426290">249. Zettlekasten</a></li>
+</ul>
+</div>
+</div>
+<div class="block" id="orgc5d6841">
+<p>
+I started making a <a href="#org3c87c5b">list</a> of my <a href="#org32e024a">interests</a> on <span class="timestamp-wrapper"><span class="timestamp">[2026-12-15 Tue 00:00]</span></span>.
+I really love <a href="#org4db4f67">philosophy</a>!
+</p>
+
+</div>
+<div id="outline-container-orgf8fb473" class="outline-2">
+<h2 id="orgf8fb473"><span class="section-number-2">1.</span> <a id="org19249a6">3D printing</a></h2>
+</div>
+<div id="outline-container-org88a3e08" class="outline-2">
+<h2 id="org88a3e08"><span class="section-number-2">2.</span> <a id="org556cc61">42</a></h2>
+</div>
+<div id="outline-container-orgc33c61e" class="outline-2">
+<h2 id="orgc33c61e"><span class="section-number-2">3.</span> <a id="org8e2de60">abstract algebra</a></h2>
+</div>
+<div id="outline-container-orgeb2dc9f" class="outline-2">
+<h2 id="orgeb2dc9f"><span class="section-number-2">4.</span> <a id="org2a78901">acting</a></h2>
+</div>
+<div id="outline-container-orgc05c2ab" class="outline-2">
+<h2 id="orgc05c2ab"><span class="section-number-2">5.</span> <a id="orgc6516d0">algebra</a></h2>
+</div>
+<div id="outline-container-orge33ce44" class="outline-2">
+<h2 id="orge33ce44"><span class="section-number-2">6.</span> <a id="org4890a05">&Alpha;</a>&#xa0;&#xa0;&#xa0;<span class="tag"><span class="Greek">Greek</span></span></h2>
+</div>
+<div id="outline-container-orgcf874d6" class="outline-2">
+<h2 id="orgcf874d6"><span class="section-number-2">7.</span> <a id="org18f13c7">Amazon</a></h2>
+</div>
+<div id="outline-container-org123a664" class="outline-2">
+<h2 id="org123a664"><span class="section-number-2">8.</span> <a id="org0f3665e">AMR</a></h2>
+</div>
+<div id="outline-container-orgaa40622" class="outline-2">
+<h2 id="orgaa40622"><span class="section-number-2">9.</span> <a id="org5b36642">anthropology</a></h2>
+</div>
+<div id="outline-container-orgb89e59d" class="outline-2">
+<h2 id="orgb89e59d"><span class="section-number-2">10.</span> <a id="orgf29fb59">Apple Computer</a></h2>
+</div>
+<div id="outline-container-orgd939e79" class="outline-2">
+<h2 id="orgd939e79"><span class="section-number-2">11.</span> <a id="orgcdc09a3">Area 51</a></h2>
+</div>
+<div id="outline-container-orgc727872" class="outline-2">
+<h2 id="orgc727872"><span class="section-number-2">12.</span> <a id="orgdbb3f12">argumentation</a></h2>
+</div>
+<div id="outline-container-org6c4fd12" class="outline-2">
+<h2 id="org6c4fd12"><span class="section-number-2">13.</span> <a id="org3e83c08">Aristotle</a></h2>
+</div>
+<div id="outline-container-org697cc3a" class="outline-2">
+<h2 id="org697cc3a"><span class="section-number-2">14.</span> <a id="org828d158">Arizona</a></h2>
+</div>
+<div id="outline-container-org3d05e31" class="outline-2">
+<h2 id="org3d05e31"><span class="section-number-2">15.</span> <a id="org8cea0b5">art</a></h2>
+</div>
+<div id="outline-container-orgf2b2fd0" class="outline-2">
+<h2 id="orgf2b2fd0"><span class="section-number-2">16.</span> <a id="org0250d80">artificial intellegence</a></h2>
+</div>
+<div id="outline-container-orge1794e6" class="outline-2">
+<h2 id="orge1794e6"><span class="section-number-2">17.</span> <a id="orgfe7ff0e">astronomy</a></h2>
+</div>
+<div id="outline-container-org096daa4" class="outline-2">
+<h2 id="org096daa4"><span class="section-number-2">18.</span> <a id="orgee9053b">atom</a></h2>
+</div>
+<div id="outline-container-orgb858b4b" class="outline-2">
+<h2 id="orgb858b4b"><span class="section-number-2">19.</span> <a id="org537879f">audiobooks</a></h2>
+</div>
+<div id="outline-container-org20a8d27" class="outline-2">
+<h2 id="org20a8d27"><span class="section-number-2">20.</span> <a id="org6633749">Avalon</a></h2>
+</div>
+<div id="outline-container-org8c84557" class="outline-2">
+<h2 id="org8c84557"><span class="section-number-2">21.</span> <a id="org41ab4d8">baking</a></h2>
+</div>
+<div id="outline-container-org6c7677f" class="outline-2">
+<h2 id="org6c7677f"><span class="section-number-2">22.</span> <a id="orgb4f9b54">beer</a></h2>
+</div>
+<div id="outline-container-orgc0f7aa3" class="outline-2">
+<h2 id="orgc0f7aa3"><span class="section-number-2">23.</span> <a id="org6ffc0f5">boats</a></h2>
+</div>
+<div id="outline-container-orgda7f912" class="outline-2">
+<h2 id="orgda7f912"><span class="section-number-2">24.</span> <a id="orgd43fd74">books</a></h2>
+</div>
+<div id="outline-container-orgdadfc06" class="outline-2">
+<h2 id="orgdadfc06"><span class="section-number-2">25.</span> <a id="orgfad1a20">Bookstores</a></h2>
+</div>
+<div id="outline-container-orgc937932" class="outline-2">
+<h2 id="orgc937932"><span class="section-number-2">26.</span> <a id="org3c12e48">Breaking Bad</a></h2>
+</div>
+<div id="outline-container-org6bd1cd9" class="outline-2">
+<h2 id="org6bd1cd9"><span class="section-number-2">27.</span> <a id="org913cdd7">Buddhism</a></h2>
+</div>
+<div id="outline-container-org8947cf6" class="outline-2">
+<h2 id="org8947cf6"><span class="section-number-2">28.</span> <a id="org9e89ddb">C++</a></h2>
+</div>
+<div id="outline-container-org966cb05" class="outline-2">
+<h2 id="org966cb05"><span class="section-number-2">29.</span> <a id="orgb6cff6e">C</a></h2>
+</div>
+<div id="outline-container-orgd3b0514" class="outline-2">
+<h2 id="orgd3b0514"><span class="section-number-2">30.</span> <a id="orgcb737ff">calculus</a></h2>
+</div>
+<div id="outline-container-org0f993bf" class="outline-2">
+<h2 id="org0f993bf"><span class="section-number-2">31.</span> <a id="org6775b3d">California</a></h2>
+</div>
+<div id="outline-container-org2175f41" class="outline-2">
+<h2 id="org2175f41"><span class="section-number-2">32.</span> <a id="org46e8aaa">California City</a></h2>
+</div>
+<div id="outline-container-org5d2a525" class="outline-2">
+<h2 id="org5d2a525"><span class="section-number-2">33.</span> <a id="orgdda5372">Canada</a></h2>
+</div>
+<div id="outline-container-org43f9649" class="outline-2">
+<h2 id="org43f9649"><span class="section-number-2">34.</span> <a id="org4a1b1f0">capitalism</a></h2>
+</div>
+<div id="outline-container-orgca9edb2" class="outline-2">
+<h2 id="orgca9edb2"><span class="section-number-2">35.</span> <a id="org771eaff">cars</a></h2>
+</div>
+<div id="outline-container-org7299d9a" class="outline-2">
+<h2 id="org7299d9a"><span class="section-number-2">36.</span> <a id="org50e69f5">Catalina Island</a></h2>
+</div>
+<div id="outline-container-orgd9d2643" class="outline-2">
+<h2 id="orgd9d2643"><span class="section-number-2">37.</span> <a id="orgf48b6b8">categories</a></h2>
+</div>
+<div id="outline-container-org81bbe3b" class="outline-2">
+<h2 id="org81bbe3b"><span class="section-number-2">38.</span> <a id="orgb37cc9a">cats</a></h2>
+</div>
+<div id="outline-container-orga38eeea" class="outline-2">
+<h2 id="orga38eeea"><span class="section-number-2">39.</span> <a id="orgdb83217">chemistry</a></h2>
+</div>
+<div id="outline-container-orgaf8f8cb" class="outline-2">
+<h2 id="orgaf8f8cb"><span class="section-number-2">40.</span> <a id="org767c7db">chess</a></h2>
+</div>
+<div id="outline-container-orge1b8f6d" class="outline-2">
+<h2 id="orge1b8f6d"><span class="section-number-2">41.</span> <a id="org0625475">Christianity</a></h2>
+</div>
+<div id="outline-container-org1bbe141" class="outline-2">
+<h2 id="org1bbe141"><span class="section-number-2">42.</span> <a id="org6a4f620">Coast Guard</a></h2>
+</div>
+<div id="outline-container-orgc5bcde5" class="outline-2">
+<h2 id="orgc5bcde5"><span class="section-number-2">43.</span> <a id="org956a133">cocktails</a></h2>
+</div>
+<div id="outline-container-org80661bb" class="outline-2">
+<h2 id="org80661bb"><span class="section-number-2">44.</span> <a id="org2737892">comedy</a></h2>
+</div>
+<div id="outline-container-orgb1d822a" class="outline-2">
+<h2 id="orgb1d822a"><span class="section-number-2">45.</span> <a id="orgb6e9d1e">communication</a></h2>
+</div>
+<div id="outline-container-orgb514557" class="outline-2">
+<h2 id="orgb514557"><span class="section-number-2">46.</span> <a id="org8e0e037">communism</a></h2>
+</div>
+<div id="outline-container-orgedf8e9c" class="outline-2">
+<h2 id="orgedf8e9c"><span class="section-number-2">47.</span> <a id="orga58395e">computer</a></h2>
+</div>
+<div id="outline-container-org89d25c1" class="outline-2">
+<h2 id="org89d25c1"><span class="section-number-2">48.</span> <a id="org88c1a42">construction</a></h2>
+</div>
+<div id="outline-container-orgff26358" class="outline-2">
+<h2 id="orgff26358"><span class="section-number-2">49.</span> <a id="org336891d">cooking</a></h2>
+</div>
+<div id="outline-container-org92114f1" class="outline-2">
+<h2 id="org92114f1"><span class="section-number-2">50.</span> <a id="org055febc">creativity</a></h2>
+</div>
+<div id="outline-container-orgdf70337" class="outline-2">
+<h2 id="orgdf70337"><span class="section-number-2">51.</span> <a id="org3cacaa4">crime</a></h2>
+</div>
+<div id="outline-container-org990f55a" class="outline-2">
+<h2 id="org990f55a"><span class="section-number-2">52.</span> <a id="orgc620cc6">critical thinking</a></h2>
+</div>
+<div id="outline-container-org708c6c0" class="outline-2">
+<h2 id="org708c6c0"><span class="section-number-2">53.</span> <a id="org1046043">CSET</a></h2>
+</div>
+<div id="outline-container-org4553269" class="outline-2">
+<h2 id="org4553269"><span class="section-number-2">54.</span> <a id="orge562340">culture</a></h2>
+</div>
+<div id="outline-container-orgc6e75a7" class="outline-2">
+<h2 id="orgc6e75a7"><span class="section-number-2">55.</span> <a id="org3869d78">current</a></h2>
+</div>
+<div id="outline-container-org444bf97" class="outline-2">
+<h2 id="org444bf97"><span class="section-number-2">56.</span> <a id="org8e4515d">directory</a></h2>
+</div>
+<div id="outline-container-org02cecd3" class="outline-2">
+<h2 id="org02cecd3"><span class="section-number-2">57.</span> <a id="org71011fd">dogs</a></h2>
+</div>
+<div id="outline-container-orga952ebd" class="outline-2">
+<h2 id="orga952ebd"><span class="section-number-2">58.</span> <a id="org41b6acf">doom scrolling</a></h2>
+</div>
+<div id="outline-container-orga4dadbc" class="outline-2">
+<h2 id="orga4dadbc"><span class="section-number-2">59.</span> <a id="org3b8630d">drawing</a></h2>
+</div>
+<div id="outline-container-org6e2e0be" class="outline-2">
+<h2 id="org6e2e0be"><span class="section-number-2">60.</span> <a id="org67b0015">driving</a></h2>
+</div>
+<div id="outline-container-org1932387" class="outline-2">
+<h2 id="org1932387"><span class="section-number-2">61.</span> <a id="orga0e0f1e">drugs</a></h2>
+</div>
+<div id="outline-container-orgf97f754" class="outline-2">
+<h2 id="orgf97f754"><span class="section-number-2">62.</span> <a id="org301e9e3">economics</a></h2>
+</div>
+<div id="outline-container-orgc937e10" class="outline-2">
+<h2 id="orgc937e10"><span class="section-number-2">63.</span> <a id="orgba0bf4a">education</a></h2>
+</div>
+<div id="outline-container-org872bcdb" class="outline-2">
+<h2 id="org872bcdb"><span class="section-number-2">64.</span> <a id="org4e1a5fa">electron</a></h2>
+</div>
+<div id="outline-container-org6fb1b3b" class="outline-2">
+<h2 id="org6fb1b3b"><span class="section-number-2">65.</span> <a id="org15c65fc">electronics</a></h2>
+</div>
+<div id="outline-container-org99070c5" class="outline-2">
+<h2 id="org99070c5"><span class="section-number-2">66.</span> <a id="org0f771dd">emacs</a></h2>
+</div>
+<div id="outline-container-orgbea7490" class="outline-2">
+<h2 id="orgbea7490"><span class="section-number-2">67.</span> <a id="orgb2ceb6c">EMT</a></h2>
+</div>
+<div id="outline-container-org97a4b02" class="outline-2">
+<h2 id="org97a4b02"><span class="section-number-2">68.</span> <a id="orgfccf30c">English</a></h2>
+</div>
+<div id="outline-container-org887e4b0" class="outline-2">
+<h2 id="org887e4b0"><span class="section-number-2">69.</span> <a id="org86d732c">ethics</a></h2>
+</div>
+<div id="outline-container-org8e2b4e3" class="outline-2">
+<h2 id="org8e2b4e3"><span class="section-number-2">70.</span> <a id="orgefb9aa2">Europe</a></h2>
+</div>
+<div id="outline-container-org01eb57e" class="outline-2">
+<h2 id="org01eb57e"><span class="section-number-2">71.</span> <a id="org58461ab">exercise</a></h2>
+</div>
+<div id="outline-container-orgfcf6e53" class="outline-2">
+<h2 id="orgfcf6e53"><span class="section-number-2">72.</span> <a id="orgb4f7413">family</a></h2>
+</div>
+<div id="outline-container-org5ed4d74" class="outline-2">
+<h2 id="org5ed4d74"><span class="section-number-2">73.</span> <a id="org04a5815">fiction</a></h2>
+</div>
+<div id="outline-container-org7f8068d" class="outline-2">
+<h2 id="org7f8068d"><span class="section-number-2">74.</span> <a id="orgcde79a8">fitness</a></h2>
+</div>
+<div id="outline-container-org036a912" class="outline-2">
+<h2 id="org036a912"><span class="section-number-2">75.</span> <a id="org643dd32">flying</a></h2>
+</div>
+<div id="outline-container-org53fe67e" class="outline-2">
+<h2 id="org53fe67e"><span class="section-number-2">76.</span> <a id="org6f35d6f">food</a></h2>
+</div>
+<div id="outline-container-org7da4ceb" class="outline-2">
+<h2 id="org7da4ceb"><span class="section-number-2">77.</span> <a id="org2d40bf9">free software</a></h2>
+</div>
+<div id="outline-container-org67ebde1" class="outline-2">
+<h2 id="org67ebde1"><span class="section-number-2">78.</span> <a id="orgbf7c64b">French</a></h2>
+</div>
+<div id="outline-container-org1c6e561" class="outline-2">
+<h2 id="org1c6e561"><span class="section-number-2">79.</span> <a id="org698716b">games</a></h2>
+</div>
+<div id="outline-container-org6d38b3f" class="outline-2">
+<h2 id="org6d38b3f"><span class="section-number-2">80.</span> <a id="orga216a3c">gardening</a></h2>
+</div>
+<div id="outline-container-orga013d4b" class="outline-2">
+<h2 id="orga013d4b"><span class="section-number-2">81.</span> <a id="org4a0dd9f">geography</a></h2>
+</div>
+<div id="outline-container-org9a0bc42" class="outline-2">
+<h2 id="org9a0bc42"><span class="section-number-2">82.</span> <a id="orge7416f3">geology</a></h2>
+</div>
+<div id="outline-container-org3216867" class="outline-2">
+<h2 id="org3216867"><span class="section-number-2">83.</span> <a id="org6395ac6">geometry</a></h2>
+</div>
+<div id="outline-container-org718058c" class="outline-2">
+<h2 id="org718058c"><span class="section-number-2">84.</span> <a id="org047afa3">German</a></h2>
+</div>
+<div id="outline-container-org1b63b0d" class="outline-2">
+<h2 id="org1b63b0d"><span class="section-number-2">85.</span> <a id="org5767300"><i>Getting things Done</i></a></h2>
+</div>
+<div id="outline-container-org6f8b414" class="outline-2">
+<h2 id="org6f8b414"><span class="section-number-2">86.</span> <a id="org91a2b86">Glendora</a></h2>
+</div>
+<div id="outline-container-org73a662e" class="outline-2">
+<h2 id="org73a662e"><span class="section-number-2">87.</span> <a id="orgca5022f">Go</a></h2>
+</div>
+<div id="outline-container-org87873dc" class="outline-2">
+<h2 id="org87873dc"><span class="section-number-2">88.</span> <a id="org2fa1160">government</a></h2>
+</div>
+<div id="outline-container-org148b0f3" class="outline-2">
+<h2 id="org148b0f3"><span class="section-number-2">89.</span> <a id="org0e49cc4">grammar</a></h2>
+</div>
+<div id="outline-container-org91ded88" class="outline-2">
+<h2 id="org91ded88"><span class="section-number-2">90.</span> <a id="orgeb2a7e8">Greek</a></h2>
+</div>
+<div id="outline-container-org1334a00" class="outline-2">
+<h2 id="org1334a00"><span class="section-number-2">91.</span> <a id="org3a6531e">greenhouse</a></h2>
+</div>
+<div id="outline-container-org1ad08d8" class="outline-2">
+<h2 id="org1ad08d8"><span class="section-number-2">92.</span> <a id="org66089b8">guitar</a></h2>
+</div>
+<div id="outline-container-orga5b232e" class="outline-2">
+<h2 id="orga5b232e"><span class="section-number-2">93.</span> <a id="orge148d45">ham radio</a></h2>
+</div>
+<div id="outline-container-org1881f9a" class="outline-2">
+<h2 id="org1881f9a"><span class="section-number-2">94.</span> <a id="org4a1cea2">Hawaii</a></h2>
+</div>
+<div id="outline-container-orga4c6030" class="outline-2">
+<h2 id="orga4c6030"><span class="section-number-2">95.</span> <a id="orge7a29fc">health</a></h2>
+</div>
+<div id="outline-container-orgeb68d79" class="outline-2">
+<h2 id="orgeb68d79"><span class="section-number-2">96.</span> <a id="org29258e6">hiking</a></h2>
+</div>
+<div id="outline-container-org943e883" class="outline-2">
+<h2 id="org943e883"><span class="section-number-2">97.</span> <a id="org02d59a1">history</a></h2>
+</div>
+<div id="outline-container-org3714cb3" class="outline-2">
+<h2 id="org3714cb3"><span class="section-number-2">98.</span> <a id="org54b6857">home</a></h2>
+</div>
+<div id="outline-container-org245613d" class="outline-2">
+<h2 id="org245613d"><span class="section-number-2">99.</span> <a id="org86eb734">house</a></h2>
+</div>
+<div id="outline-container-orga0308fc" class="outline-2">
+<h2 id="orga0308fc"><span class="section-number-2">100.</span> <a id="org17fdef8">humor</a></h2>
+</div>
+<div id="outline-container-org470a834" class="outline-2">
+<h2 id="org470a834"><span class="section-number-2">101.</span> <a id="orgf814bf8">information</a></h2>
+</div>
+<div id="outline-container-org320438e" class="outline-2">
+<h2 id="org320438e"><span class="section-number-2">102.</span> <a id="org85889fd">Intellectualism</a></h2>
+</div>
+<div id="outline-container-org21a7da5" class="outline-2">
+<h2 id="org21a7da5"><span class="section-number-2">103.</span> <a id="org32e024a">interests</a></h2>
+</div>
+<div id="outline-container-org4b035c7" class="outline-2">
+<h2 id="org4b035c7"><span class="section-number-2">104.</span> <a id="orgb61d894">internet</a></h2>
+</div>
+<div id="outline-container-org01c0772" class="outline-2">
+<h2 id="org01c0772"><span class="section-number-2">105.</span> <a id="org2af4d6c">investing</a></h2>
+</div>
+<div id="outline-container-orge265720" class="outline-2">
+<h2 id="orge265720"><span class="section-number-2">106.</span> <a id="org20d445b">Islam</a></h2>
+</div>
+<div id="outline-container-orgc458687" class="outline-2">
+<h2 id="orgc458687"><span class="section-number-2">107.</span> <a id="orge0fe02a">Italian</a></h2>
+</div>
+<div id="outline-container-orge28e688" class="outline-2">
+<h2 id="orge28e688"><span class="section-number-2">108.</span> <a id="org1116831">Italy</a></h2>
+</div>
+<div id="outline-container-org2c9fffe" class="outline-2">
+<h2 id="org2c9fffe"><span class="section-number-2">109.</span> <a id="orgd2eb5f3">Java</a></h2>
+</div>
+<div id="outline-container-org10a9973" class="outline-2">
+<h2 id="org10a9973"><span class="section-number-2">110.</span> <a id="orgccdbf8a">journaling</a></h2>
+</div>
+<div id="outline-container-orgf59088d" class="outline-2">
+<h2 id="orgf59088d"><span class="section-number-2">111.</span> <a id="orgfc765e0">journalism</a></h2>
+</div>
+<div id="outline-container-org5ea9202" class="outline-2">
+<h2 id="org5ea9202"><span class="section-number-2">112.</span> <a id="orgf98bbfa">Karen</a></h2>
+</div>
+<div id="outline-container-org89c3b9c" class="outline-2">
+<h2 id="org89c3b9c"><span class="section-number-2">113.</span> <a id="org0b6baa8">Kindle</a></h2>
+</div>
+<div id="outline-container-org155a6a6" class="outline-2">
+<h2 id="org155a6a6"><span class="section-number-2">114.</span> <a id="orgfcb54af">knowledge</a></h2>
+</div>
+<div id="outline-container-orgc05dd66" class="outline-2">
+<h2 id="orgc05dd66"><span class="section-number-2">115.</span> <a id="orgde52bc1">koi</a></h2>
+</div>
+<div id="outline-container-org8859005" class="outline-2">
+<h2 id="org8859005"><span class="section-number-2">116.</span> <a id="org909276b">Lahina</a></h2>
+</div>
+<div id="outline-container-orgf1393a9" class="outline-2">
+<h2 id="orgf1393a9"><span class="section-number-2">117.</span> <a id="orgdd553f3">Lake Havasu</a></h2>
+</div>
+<div id="outline-container-orgc46a7fe" class="outline-2">
+<h2 id="orgc46a7fe"><span class="section-number-2">118.</span> <a id="org31b2c9f">language</a></h2>
+</div>
+<div id="outline-container-orgc1127c9" class="outline-2">
+<h2 id="orgc1127c9"><span class="section-number-2">119.</span> <a id="orgf19a11a">Latin</a></h2>
+</div>
+<div id="outline-container-org424b371" class="outline-2">
+<h2 id="org424b371"><span class="section-number-2">120.</span> <a id="org64180cb">law</a></h2>
+</div>
+<div id="outline-container-org9ea1120" class="outline-2">
+<h2 id="org9ea1120"><span class="section-number-2">121.</span> <a id="orga365613">law enforcement</a></h2>
+</div>
+<div id="outline-container-org4a04f4f" class="outline-2">
+<h2 id="org4a04f4f"><span class="section-number-2">122.</span> <a id="org1031b2b">law school</a></h2>
+</div>
+<div id="outline-container-orgb5c66ba" class="outline-2">
+<h2 id="orgb5c66ba"><span class="section-number-2">123.</span> <a id="orgc4f6868">learning</a></h2>
+</div>
+<div id="outline-container-org1ae06c2" class="outline-2">
+<h2 id="org1ae06c2"><span class="section-number-2">124.</span> <a id="org280430d">life</a></h2>
+</div>
+<div id="outline-container-org6fc9b61" class="outline-2">
+<h2 id="org6fc9b61"><span class="section-number-2">125.</span> <a id="org9e2bc0f">life-long learning</a></h2>
+</div>
+<div id="outline-container-org24bc8b0" class="outline-2">
+<h2 id="org24bc8b0"><span class="section-number-2">126.</span> <a id="org8d374e3">linear algebra</a></h2>
+</div>
+<div id="outline-container-orgab89926" class="outline-2">
+<h2 id="orgab89926"><span class="section-number-2">127.</span> <a id="orgcd07e9a">linguistics</a></h2>
+</div>
+<div id="outline-container-org345eddd" class="outline-2">
+<h2 id="org345eddd"><span class="section-number-2">128.</span> <a id="orgf50057d">linux</a></h2>
+</div>
+<div id="outline-container-orgbe3e466" class="outline-2">
+<h2 id="orgbe3e466"><span class="section-number-2">129.</span> <a id="orgacc84b5">lisp</a></h2>
+</div>
+<div id="outline-container-org5dc219c" class="outline-2">
+<h2 id="org5dc219c"><span class="section-number-2">130.</span> <a id="org3c87c5b">list</a></h2>
+</div>
+<div id="outline-container-orgc2af79e" class="outline-2">
+<h2 id="orgc2af79e"><span class="section-number-2">131.</span> <a id="org92dbf04">logic</a></h2>
+</div>
+<div id="outline-container-org140e4b7" class="outline-2">
+<h2 id="org140e4b7"><span class="section-number-2">132.</span> <a id="org2c8b611">longevity</a></h2>
+</div>
+<div id="outline-container-org4935f3c" class="outline-2">
+<h2 id="org4935f3c"><span class="section-number-2">133.</span> <a id="org5aac2ff">Los Angeles</a></h2>
+</div>
+<div id="outline-container-orga3e31eb" class="outline-2">
+<h2 id="orga3e31eb"><span class="section-number-2">134.</span> <a id="orgdf2d006">making lists</a></h2>
+</div>
+<div id="outline-container-org5134460" class="outline-2">
+<h2 id="org5134460"><span class="section-number-2">135.</span> <a id="orgc133923">marijuana</a></h2>
+</div>
+<div id="outline-container-orgd39ba2d" class="outline-2">
+<h2 id="orgd39ba2d"><span class="section-number-2">136.</span> <a id="org9757a07">marriage</a></h2>
+</div>
+<div id="outline-container-orgc978597" class="outline-2">
+<h2 id="orgc978597"><span class="section-number-2">137.</span> <a id="org1e79c6a">mathematics</a></h2>
+</div>
+<div id="outline-container-orgc4fe646" class="outline-2">
+<h2 id="orgc4fe646"><span class="section-number-2">138.</span> <a id="org7438859">medical school</a></h2>
+</div>
+<div id="outline-container-org641686b" class="outline-2">
+<h2 id="org641686b"><span class="section-number-2">139.</span> <a id="orgeff9fb6">medicine</a></h2>
+</div>
+<div id="outline-container-org90a2256" class="outline-2">
+<h2 id="org90a2256"><span class="section-number-2">140.</span> <a id="orge198aa4">metaphysics</a></h2>
+</div>
+<div id="outline-container-org62d83e3" class="outline-2">
+<h2 id="org62d83e3"><span class="section-number-2">141.</span> <a id="org221dc93">Mexico</a></h2>
+</div>
+<div id="outline-container-org50f7412" class="outline-2">
+<h2 id="org50f7412"><span class="section-number-2">142.</span> <a id="orga5718ca">military</a></h2>
+</div>
+<div id="outline-container-orgde1705d" class="outline-2">
+<h2 id="orgde1705d"><span class="section-number-2">143.</span> <a id="org270eed7">mindfulness</a></h2>
+</div>
+<div id="outline-container-org1abe5a5" class="outline-2">
+<h2 id="org1abe5a5"><span class="section-number-2">144.</span> <a id="orgc1c5b74">money</a></h2>
+</div>
+<div id="outline-container-orgef045e5" class="outline-2">
+<h2 id="orgef045e5"><span class="section-number-2">145.</span> <a id="orgd5fcbcf">movies</a></h2>
+</div>
+<div id="outline-container-org0a4d1b6" class="outline-2">
+<h2 id="org0a4d1b6"><span class="section-number-2">146.</span> <a id="org5c8ba4c">music</a></h2>
+</div>
+<div id="outline-container-orge2aca9e" class="outline-2">
+<h2 id="orge2aca9e"><span class="section-number-2">147.</span> <a id="org91a9c24">Needles</a></h2>
+</div>
+<div id="outline-container-orga706688" class="outline-2">
+<h2 id="orga706688"><span class="section-number-2">148.</span> <a id="orgc7c8da4">networks</a></h2>
+</div>
+<div id="outline-container-org5d463d1" class="outline-2">
+<h2 id="org5d463d1"><span class="section-number-2">149.</span> <a id="org5e6486f">neutron</a></h2>
+</div>
+<div id="outline-container-orgfdb51f1" class="outline-2">
+<h2 id="orgfdb51f1"><span class="section-number-2">150.</span> <a id="orgd9f7b6b">NGSS</a></h2>
+</div>
+<div id="outline-container-org37519c3" class="outline-2">
+<h2 id="org37519c3"><span class="section-number-2">151.</span> <a id="org5588ad3">non-fiction</a></h2>
+</div>
+<div id="outline-container-orgcb69c71" class="outline-2">
+<h2 id="orgcb69c71"><span class="section-number-2">152.</span> <a id="org12f2603">notes</a></h2>
+</div>
+<div id="outline-container-orgc70f3bc" class="outline-2">
+<h2 id="orgc70f3bc"><span class="section-number-2">153.</span> <a id="org9fa5270">note taking</a></h2>
+</div>
+<div id="outline-container-org8e8d56c" class="outline-2">
+<h2 id="org8e8d56c"><span class="section-number-2">154.</span> <a id="orgf07a065">&Omega;</a></h2>
+</div>
+<div id="outline-container-orgb78d257" class="outline-2">
+<h2 id="orgb78d257"><span class="section-number-2">155.</span> <a id="orgf691aa5">organization</a></h2>
+</div>
+<div id="outline-container-org1475ba8" class="outline-2">
+<h2 id="org1475ba8"><span class="section-number-2">156.</span> <a id="orgcf44c2b">orgmode</a></h2>
+<div class="outline-text-2" id="text-156">
+<ul class="org-ul">
+<li><a href="https://en.wikipedia.org/wiki/Org-mode">wikipedia</a></li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org1632c97" class="outline-2">
+<h2 id="org1632c97"><span class="section-number-2">157.</span> <a id="org035b4a7">Our Town</a></h2>
+</div>
+<div id="outline-container-orge8e5c07" class="outline-2">
+<h2 id="orge8e5c07"><span class="section-number-2">158.</span> <a id="orgab0e73f">PACS</a></h2>
+</div>
+<div id="outline-container-org3bef9ee" class="outline-2">
+<h2 id="org3bef9ee"><span class="section-number-2">159.</span> <a id="orgc326b45">painting</a></h2>
+</div>
+<div id="outline-container-org3e2e082" class="outline-2">
+<h2 id="org3e2e082"><span class="section-number-2">160.</span> <a id="org92ea363">pandoc</a></h2>
+</div>
+<div id="outline-container-orgbe2d09a" class="outline-2">
+<h2 id="orgbe2d09a"><span class="section-number-2">161.</span> <a id="orgb4084fe">parenting</a></h2>
+</div>
+<div id="outline-container-org66bba90" class="outline-2">
+<h2 id="org66bba90"><span class="section-number-2">162.</span> <a id="org62dd6b8">Parker</a></h2>
+</div>
+<div id="outline-container-org48f0eca" class="outline-2">
+<h2 id="org48f0eca"><span class="section-number-2">163.</span> <a id="orge9ab15f">people</a></h2>
+</div>
+<div id="outline-container-org6f3c134" class="outline-2">
+<h2 id="org6f3c134"><span class="section-number-2">164.</span> <a id="org5e8ecec">pets</a></h2>
+</div>
+<div id="outline-container-orgf6859df" class="outline-2">
+<h2 id="orgf6859df"><span class="section-number-2">165.</span> <a id="org4db4f67">philosophy</a></h2>
+</div>
+<div id="outline-container-org5efa66b" class="outline-2">
+<h2 id="org5efa66b"><span class="section-number-2">166.</span> <a id="orgb19d752">physics</a></h2>
+</div>
+<div id="outline-container-orgdf7f00c" class="outline-2">
+<h2 id="orgdf7f00c"><span class="section-number-2">167.</span> <a id="orgb62b222">&pi;</a></h2>
+</div>
+<div id="outline-container-orgb43a46e" class="outline-2">
+<h2 id="orgb43a46e"><span class="section-number-2">168.</span> <a id="org7a6035d">piano</a></h2>
+</div>
+<div id="outline-container-orgc579194" class="outline-2">
+<h2 id="orgc579194"><span class="section-number-2">169.</span> <a id="org0449c63">planes</a></h2>
+</div>
+<div id="outline-container-orgf765a92" class="outline-2">
+<h2 id="orgf765a92"><span class="section-number-2">170.</span> <a id="org94e4ef0">Plato</a></h2>
+</div>
+<div id="outline-container-orgf89ce85" class="outline-2">
+<h2 id="orgf89ce85"><span class="section-number-2">171.</span> <a id="orgf6c434b">plumbing</a></h2>
+</div>
+<div id="outline-container-org7810da7" class="outline-2">
+<h2 id="org7810da7"><span class="section-number-2">172.</span> <a id="org0ad0949">politics</a></h2>
+</div>
+<div id="outline-container-orgc35aef6" class="outline-2">
+<h2 id="orgc35aef6"><span class="section-number-2">173.</span> <a id="org40d8661">pornography</a></h2>
+</div>
+<div id="outline-container-orgcb2d144" class="outline-2">
+<h2 id="orgcb2d144"><span class="section-number-2">174.</span> <a id="orgb80d935">power</a></h2>
+</div>
+<div id="outline-container-orge984474" class="outline-2">
+<h2 id="orge984474"><span class="section-number-2">175.</span> <a id="org692096b">preparation</a></h2>
+</div>
+<div id="outline-container-orgadf9b80" class="outline-2">
+<h2 id="orgadf9b80"><span class="section-number-2">176.</span> <a id="org101f197">programming languages</a></h2>
+</div>
+<div id="outline-container-orgbdae96a" class="outline-2">
+<h2 id="orgbdae96a"><span class="section-number-2">177.</span> <a id="org2de0805">proton</a></h2>
+</div>
+<div id="outline-container-orgf6af474" class="outline-2">
+<h2 id="orgf6af474"><span class="section-number-2">178.</span> <a id="org8615940">psychology</a></h2>
+</div>
+<div id="outline-container-org1c0d099" class="outline-2">
+<h2 id="org1c0d099"><span class="section-number-2">179.</span> <a id="orgb904d4e">Python</a></h2>
+</div>
+<div id="outline-container-org58f0d87" class="outline-2">
+<h2 id="org58f0d87"><span class="section-number-2">180.</span> <a id="org30c24cf">radio</a></h2>
+</div>
+<div id="outline-container-orgc2b4f59" class="outline-2">
+<h2 id="orgc2b4f59"><span class="section-number-2">181.</span> <a id="org9f6a58f">reading</a></h2>
+</div>
+<div id="outline-container-org07a688b" class="outline-2">
+<h2 id="org07a688b"><span class="section-number-2">182.</span> <a id="orge8d21d6">real estate</a></h2>
+</div>
+<div id="outline-container-org409ff4b" class="outline-2">
+<h2 id="org409ff4b"><span class="section-number-2">183.</span> <a id="org055ab7f">religion</a></h2>
+</div>
+<div id="outline-container-org608bbac" class="outline-2">
+<h2 id="org608bbac"><span class="section-number-2">184.</span> <a id="orgd79734c">resistance</a></h2>
+</div>
+<div id="outline-container-org02b2052" class="outline-2">
+<h2 id="org02b2052"><span class="section-number-2">185.</span> <a id="orgf5da974">retirement</a></h2>
+</div>
+<div id="outline-container-orgdad8b3f" class="outline-2">
+<h2 id="orgdad8b3f"><span class="section-number-2">186.</span> <a id="org0067e71">Rick and Morty</a></h2>
+</div>
+<div id="outline-container-org6d34cf7" class="outline-2">
+<h2 id="org6d34cf7"><span class="section-number-2">187.</span> <a id="org32c07a4">Rome</a></h2>
+</div>
+<div id="outline-container-org912cbf7" class="outline-2">
+<h2 id="org912cbf7"><span class="section-number-2">188.</span> <a id="orge9c27a5">Ruby</a></h2>
+</div>
+<div id="outline-container-orgcc2bdad" class="outline-2">
+<h2 id="orgcc2bdad"><span class="section-number-2">189.</span> <a id="org4f486e1">running</a></h2>
+</div>
+<div id="outline-container-orgdf14cfc" class="outline-2">
+<h2 id="orgdf14cfc"><span class="section-number-2">190.</span> <a id="orgcd23949">Rust</a></h2>
+</div>
+<div id="outline-container-orgc7df3c6" class="outline-2">
+<h2 id="orgc7df3c6"><span class="section-number-2">191.</span> <a id="orge73e66e">sailing</a></h2>
+</div>
+<div id="outline-container-orgd76fde5" class="outline-2">
+<h2 id="orgd76fde5"><span class="section-number-2">192.</span> <a id="org559adbf">San Bernardino</a></h2>
+</div>
+<div id="outline-container-orga63a766" class="outline-2">
+<h2 id="orga63a766"><span class="section-number-2">193.</span> <a id="org5d1502d">San Dimas</a></h2>
+</div>
+<div id="outline-container-org5f4898c" class="outline-2">
+<h2 id="org5f4898c"><span class="section-number-2">194.</span> <a id="org60bc8b7">Santa Clarita</a></h2>
+</div>
+<div id="outline-container-org32f94cc" class="outline-2">
+<h2 id="org32f94cc"><span class="section-number-2">195.</span> <a id="org0d60135">Satanism</a></h2>
+</div>
+<div id="outline-container-org519ab6b" class="outline-2">
+<h2 id="org519ab6b"><span class="section-number-2">196.</span> <a id="orgddee82a">science</a></h2>
+</div>
+<div id="outline-container-org02a056e" class="outline-2">
+<h2 id="org02a056e"><span class="section-number-2">197.</span> <a id="org72149a2">science fiction</a></h2>
+</div>
+<div id="outline-container-org3d38d66" class="outline-2">
+<h2 id="org3d38d66"><span class="section-number-2">198.</span> <a id="org7ca5882">screenwriting</a></h2>
+</div>
+<div id="outline-container-org368ea86" class="outline-2">
+<h2 id="org368ea86"><span class="section-number-2">199.</span> <a id="orgffd5e46">scuba diving</a></h2>
+</div>
+<div id="outline-container-org1cfacbb" class="outline-2">
+<h2 id="org1cfacbb"><span class="section-number-2">200.</span> <a id="org5714646">Sherman Oaks</a></h2>
+</div>
+<div id="outline-container-org6ba954a" class="outline-2">
+<h2 id="org6ba954a"><span class="section-number-2">201.</span> <a id="orgb54e631">shit</a></h2>
+</div>
+<div id="outline-container-org4cc1a0d" class="outline-2">
+<h2 id="org4cc1a0d"><span class="section-number-2">202.</span> <a id="org0e6a649">Simi Valley</a></h2>
+</div>
+<div id="outline-container-org9cb9b90" class="outline-2">
+<h2 id="org9cb9b90"><span class="section-number-2">203.</span> <a id="orge00cc5b">singing</a></h2>
+</div>
+<div id="outline-container-org0cb2a94" class="outline-2">
+<h2 id="org0cb2a94"><span class="section-number-2">204.</span> <a id="org7bdbc19">sleeping</a></h2>
+</div>
+<div id="outline-container-org7aec22d" class="outline-2">
+<h2 id="org7aec22d"><span class="section-number-2">205.</span> <a id="org935fb3f">snakes</a></h2>
+</div>
+<div id="outline-container-org6aa86d5" class="outline-2">
+<h2 id="org6aa86d5"><span class="section-number-2">206.</span> <a id="org48e6cc6">socialism</a></h2>
+</div>
+<div id="outline-container-org1c25ff7" class="outline-2">
+<h2 id="org1c25ff7"><span class="section-number-2">207.</span> <a id="org883f6aa">social media</a></h2>
+</div>
+<div id="outline-container-orgc72b108" class="outline-2">
+<h2 id="orgc72b108"><span class="section-number-2">208.</span> <a id="orge47ab13">software</a></h2>
+</div>
+<div id="outline-container-orgfa5916e" class="outline-2">
+<h2 id="orgfa5916e"><span class="section-number-2">209.</span> <a id="org9d4ae94">soldering</a></h2>
+</div>
+<div id="outline-container-org8cab931" class="outline-2">
+<h2 id="org8cab931"><span class="section-number-2">210.</span> <a id="org61d4223">song writing</a></h2>
+</div>
+<div id="outline-container-org3fe8699" class="outline-2">
+<h2 id="org3fe8699"><span class="section-number-2">211.</span> <a id="org2375352">Spanish</a></h2>
+</div>
+<div id="outline-container-orgac3220a" class="outline-2">
+<h2 id="orgac3220a"><span class="section-number-2">212.</span> <a id="org95423e9">spelling</a></h2>
+</div>
+<div id="outline-container-orgaec25bf" class="outline-2">
+<h2 id="orgaec25bf"><span class="section-number-2">213.</span> <a id="org0c2d45c">spirituality</a></h2>
+</div>
+<div id="outline-container-org512a916" class="outline-2">
+<h2 id="org512a916"><span class="section-number-2">214.</span> <a id="org64d3512">Steve Jobs</a></h2>
+</div>
+<div id="outline-container-org7d3cc1e" class="outline-2">
+<h2 id="org7d3cc1e"><span class="section-number-2">215.</span> <a id="orgc0ad6ce">surfing</a></h2>
+</div>
+<div id="outline-container-orgfd127f0" class="outline-2">
+<h2 id="orgfd127f0"><span class="section-number-2">216.</span> <a id="org463a45d">systems</a></h2>
+</div>
+<div id="outline-container-org226457d" class="outline-2">
+<h2 id="org226457d"><span class="section-number-2">217.</span> <a id="org43b69bd">tags</a></h2>
+</div>
+<div id="outline-container-org60061a2" class="outline-2">
+<h2 id="org60061a2"><span class="section-number-2">218.</span> <a id="org7e67afd">teaching</a></h2>
+</div>
+<div id="outline-container-org3360568" class="outline-2">
+<h2 id="org3360568"><span class="section-number-2">219.</span> <a id="orgf22fe38">technology</a></h2>
+</div>
+<div id="outline-container-org45a6553" class="outline-2">
+<h2 id="org45a6553"><span class="section-number-2">220.</span> <a id="orgf227a0e">television</a></h2>
+</div>
+<div id="outline-container-org979bea5" class="outline-2">
+<h2 id="org979bea5"><span class="section-number-2">221.</span> <a id="org84202ce">terms</a></h2>
+</div>
+<div id="outline-container-orgd5b46be" class="outline-2">
+<h2 id="orgd5b46be"><span class="section-number-2">222.</span> <a id="orgedde4a8">theater</a></h2>
+</div>
+<div id="outline-container-org40cbde5" class="outline-2">
+<h2 id="org40cbde5"><span class="section-number-2">223.</span> <a id="org17ffed0">The Great Courses</a></h2>
+</div>
+<div id="outline-container-org3c01877" class="outline-2">
+<h2 id="org3c01877"><span class="section-number-2">224.</span> <a id="orgee9348b">The Teaching Company</a></h2>
+</div>
+<div id="outline-container-org17c8de9" class="outline-2">
+<h2 id="org17c8de9"><span class="section-number-2">225.</span> <a id="org6065f60">thinking</a></h2>
+</div>
+<div id="outline-container-org688319b" class="outline-2">
+<h2 id="org688319b"><span class="section-number-2">226.</span> <a id="orga5d2eda">thought experiment</a></h2>
+</div>
+<div id="outline-container-orgd57fb31" class="outline-2">
+<h2 id="orgd57fb31"><span class="section-number-2">227.</span> <a id="orgc78dcd6">thoughts</a></h2>
+</div>
+<div id="outline-container-org91efc9a" class="outline-2">
+<h2 id="org91efc9a"><span class="section-number-2">228.</span> <a id="org22d1dc0">time management</a></h2>
+</div>
+<div id="outline-container-org4b3c445" class="outline-2">
+<h2 id="org4b3c445"><span class="section-number-2">229.</span> <a id="org59694de">tools</a></h2>
+</div>
+<div id="outline-container-org21a0e7d" class="outline-2">
+<h2 id="org21a0e7d"><span class="section-number-2">230.</span> <a id="org6fe20a6">travel</a></h2>
+</div>
+<div id="outline-container-org049e959" class="outline-2">
+<h2 id="org049e959"><span class="section-number-2">231.</span> <a id="org5f1176a">trigonometry</a></h2>
+</div>
+<div id="outline-container-org27e16bb" class="outline-2">
+<h2 id="org27e16bb"><span class="section-number-2">232.</span> <a id="orgcce2352">truth</a></h2>
+</div>
+<div id="outline-container-org7778746" class="outline-2">
+<h2 id="org7778746"><span class="section-number-2">233.</span> <a id="org3dc9b0e">universe</a></h2>
+</div>
+<div id="outline-container-org66df09b" class="outline-2">
+<h2 id="org66df09b"><span class="section-number-2">234.</span> <a id="orga71a0a2">Venice</a></h2>
+</div>
+<div id="outline-container-org705e11c" class="outline-2">
+<h2 id="org705e11c"><span class="section-number-2">235.</span> <a id="orged7f9ed">Ventura</a></h2>
+</div>
+<div id="outline-container-org2cef190" class="outline-2">
+<h2 id="org2cef190"><span class="section-number-2">236.</span> <a id="org8dc669c">vim</a></h2>
+</div>
+<div id="outline-container-orgef2abf1" class="outline-2">
+<h2 id="orgef2abf1"><span class="section-number-2">237.</span> <a id="org05d268d">vocabulary</a></h2>
+</div>
+<div id="outline-container-org6de6989" class="outline-2">
+<h2 id="org6de6989"><span class="section-number-2">238.</span> <a id="orgeae278b">web development</a></h2>
+</div>
+<div id="outline-container-org1e323d4" class="outline-2">
+<h2 id="org1e323d4"><span class="section-number-2">239.</span> <a id="orgb6f34f8">welding</a></h2>
+</div>
+<div id="outline-container-org053ccd6" class="outline-2">
+<h2 id="org053ccd6"><span class="section-number-2">240.</span> <a id="orgb0d4178">West Hollywood</a></h2>
+</div>
+<div id="outline-container-org229ed2e" class="outline-2">
+<h2 id="org229ed2e"><span class="section-number-2">241.</span> <a id="org25f974b">Westmed</a></h2>
+</div>
+<div id="outline-container-org6ce7369" class="outline-2">
+<h2 id="org6ce7369"><span class="section-number-2">242.</span> <a id="org987c3d5">wine</a></h2>
+</div>
+<div id="outline-container-org04a61cf" class="outline-2">
+<h2 id="org04a61cf"><span class="section-number-2">243.</span> <a id="org8920cd2">wisdom</a></h2>
+</div>
+<div id="outline-container-orgffb5475" class="outline-2">
+<h2 id="orgffb5475"><span class="section-number-2">244.</span> <a id="org6bb4dcd"><i>Women, fire, and dangerous things</i></a></h2>
+</div>
+<div id="outline-container-orgd01d691" class="outline-2">
+<h2 id="orgd01d691"><span class="section-number-2">245.</span> <a id="org8370820">wood working</a></h2>
+</div>
+<div id="outline-container-org1c4f0cd" class="outline-2">
+<h2 id="org1c4f0cd"><span class="section-number-2">246.</span> <a id="org1441bd4">work</a></h2>
+</div>
+<div id="outline-container-orgae89e75" class="outline-2">
+<h2 id="orgae89e75"><span class="section-number-2">247.</span> <a id="org3a49334">writers</a></h2>
+</div>
+<div id="outline-container-org04aa467" class="outline-2">
+<h2 id="org04aa467"><span class="section-number-2">248.</span> <a id="org079fc63">writing</a></h2>
+</div>
+<div id="outline-container-org7426290" class="outline-2">
+<h2 id="org7426290"><span class="section-number-2">249.</span> <a id="orgde3e70b">Zettlekasten</a></h2>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="date">Date: 2026-12-14 Mon 07:03</p>
+<p class="author">Author: tyler</p>
+<p class="date">Created: 2026-12-18 Fri 07:13</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>
