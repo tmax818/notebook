@@ -3,12 +3,35 @@
 #+startup: entitiespretty
 #+link: wikipedia https://en.wikipedia.org/wiki/%s
 
-#+begin_block introduction
-I started making a list of my interests on [2026-12-15 Tue].
-I really love philosophy!
-#+end_block
+
+* <<<discrete mathematics>>>
+
+docview:/run/media/tyler/refs/pdf/DiscreteMathematicsRosen8.pdf
+
+* <<<calculus>>>
+
+** calculus one
+
+- [[docview:/run/media/tyler/refs/pdf/DG1007_94C6D.PDF][teaching company]]
 
 
+** calculus two
+
+- docview:/run/media/tyler/refs/pdf/DG1018_Cpy61.pdf
+
+** <<<multivariable calculus>>>
+
+docview:/run/media/tyler/refs/pdf/DG1023_8L2M4R.pdf::17
+
+* <<<pandoc>>>
+
+I spent an embarrassing amount of time copying and pasting things from the internet.
+I was able to convert from docx to md with one pandoc command.
+
+** links
+
+- https://pandoc.org/
+- https://github.com/jgm/pandoc
 
 * <<<Zettlekasten>>> :notes:
 
@@ -26,3 +49,5 @@ Tags / Keywords (optional) — For grouping by theme when links alone aren't eno
 
 ** links
 - https://en.wikipedia.org/wiki/Zettelkasten
+
+
