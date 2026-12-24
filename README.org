@@ -2,4 +2,4 @@
 
 * Introduction
 
-This is my [[file:index.org::#zettelkasten]] notebook.
+This is my [[file:index.org::#zettelkasten][zettelkasten]] notebook.
