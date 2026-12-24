@@ -33,7 +33,10 @@ I was able to convert from docx to md with one pandoc command.
 - https://pandoc.org/
 - https://github.com/jgm/pandoc
 
-* <<<Zettlekasten>>> :notes:
+* <<<zettelkasten>>>                                                  :notes:
+:properties:
+:CUSTOM_ID: zettelkasten
+:end:
 
 ** ai answer to what goes on note cards
 

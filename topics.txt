@@ -202,7 +202,7 @@ I really love philosophy!
 * <<<physics>>>
 * <<<\pi>>>
 * <<<piano>>>
-* <<<pilot licence>>>
+* <<<pilot license>>>
 * <<<planes>>>
 * <<<Plato>>>
 * <<<plumbing>>>
@@ -227,7 +227,7 @@ I really love philosophy!
 * <<<running>>>
 * <<<Rust>>>
 * <<<sailing>>>
-* <<<San Bernardino>>>
+* <<<San Bernardo>>>
 * <<<San Dimas>>>
 * <<<Santa Clarita>>>
 * <<<Satanism>>>
